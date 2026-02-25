@@ -1,0 +1,9 @@
+ultralytics
+streamlit
+python-dotenv
+pillow
+matplotlib
+pandas
+numpy
+opencv-python-headless
+PyYAML
